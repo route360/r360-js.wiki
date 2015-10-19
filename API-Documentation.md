@@ -130,7 +130,6 @@ pathSerializer       | string     | —         | compact, geojson  | a string i
 ——— frame            | JSONObject | —         | —                 | this is legacy code, we could just add time/date/duration directly to transit
 ———— time            | int        | seconds   | 0 to 86400        | the time of the day (in seconds, 11 am == 11 * 3600 == 39600) when the routing should start
 ———— date            | int        | date      | currentDate       | the date (yyyymmdd) on which the routing should take place, 19th of October 2015 == 20151019
-———— duration        | int        | seconds   | possible number   | **not public**: defines the length of the time frame in which connections are considered for routing
 **targets**          | JSONArray[JSONObject]  | —               | | all the target points to which to make a routing. each point has the following properties 
 — id                 | string     | —         | ?                 | set your applications id for this target point to later on find it in the server's response
 — lat                | double     | degree    | -90 to 90         | latitude
