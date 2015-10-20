@@ -23,7 +23,7 @@ Takes parameters:
 
 parameter             | type         | full name
 ---                   |---           |---
-cfg                   | String (JSON)| config
+cfg                   | String (JSON)| [[APIConfig]]
 network               | Network      | 
 layerManager          |              |
 ➝ pFrom              | Point        | startingPoint
