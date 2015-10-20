@@ -26,11 +26,11 @@ parameter             | type         | full name
 cfg                   | String (JSON)| [[APIConfig]]
 network               | Network      | 
 layerManager          |              |
-➝ pFrom              | Point        | startingPoint
-➝➝ id               | String       | id
-➝➝ label            | String       | label
-➝➝ x                | double       | x
-➝➝ y                | double       | y
+— pFrom              | Point        | startingPoint
+—— id               | String       | id
+—— label            | String       | label
+—— x                | double       | x
+—— y                | double       | y
 routing               |  |
 serializer            |  |
 
@@ -83,4 +83,22 @@ jQuery21407051629743073136_1445327375342({
 
 key | type
 --- | ---
-a | b
+code | String
+data | JSONObject
+— routes | JSONArray[JSONObject]
+—— travelTime | Integer
+—— length     | Double
+—— id         | String
+—— segments   | JSONArray[JSONObjects]
+——— travelTime | Integer
+——— length     | Double
+——— endname    | String
+——— type       | String
+——— points     | JSONArray[JSONArray[Int,Int,Int]]
+——— departureTime| Integer
+——— routeShortName| String
+——— arrivalTime| Integer
+——— startName  | String
+——— routeType  | Integer
+——— tripHeadSign| String
+——— isTransit  | Boolean
