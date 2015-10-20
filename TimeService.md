@@ -7,7 +7,7 @@ Consumes: MediaType.APPLICATION_JSON
 Produces: MediaType.APPLICATION_JSON  
 RolesAllowed: `time`
 
-Example:
+### Request ###
 ```
 POST /v1/time?key=ENTER-KEY-HERE HTTP/1.1
 Host: api.route360.net
