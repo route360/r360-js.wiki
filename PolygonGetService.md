@@ -21,7 +21,7 @@ Accept-Language: en-US,en;q=0.8,de-DE;q=0.6,de;q=0.4
 parameter | type          | description
 ---       |---            |---
 cb        | String        | prefix of the response
-cfg       | String (JSON) | see bottom of the page for explanation
+cfg       | String (JSON) | [[APIConfig]]
 key       | String        | your personal api key
 
 
