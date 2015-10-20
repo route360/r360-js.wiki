@@ -7,7 +7,8 @@ Consumes: MediaType.APPLICATION_JSON
 Produces: MediaType.APPLICATION_JSON  
 RolesAllowed: `polygon`
 
-## Request ##
+### Request ###
+
 ```
 POST /v1/polygon_post?key=ENTER-KEY-HERE HTTP/1.1
 Connection: keep-alive
