@@ -26,7 +26,7 @@ parameter         | type         | full name
 ---               |---           |---
 referer           | |
 key               | | 
-config            | String (JSON)| config
+config            | String (JSON)| [[APIConfig]]
 
 This method returns the server side cached travel times for a set of given source points and a set of given target points. The output of this method looks like this:
  
