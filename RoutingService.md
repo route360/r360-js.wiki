@@ -8,7 +8,7 @@ Path: `route`
 Produces: "application/x-javascript;charset=utf-8"  
 RolesAllowed: `route` 
 
-Example:
+### Request ###
 ```
 GET /route?cfg={"sources":[{"lat":59.911667,"lng":10.750833,"id":"","tm":{"bike":{"speed":20,"uphill":40,"downhill":-20}}}],"targets":[{"lat":59.92285034353424,"lng":10.734672546386719,"id":""}],"pathSerializer":"compact","elevation":true}&cb=jQuery1102016712046810425818_1444997640749&key=ENTER-KEY-HERE&_=1444997640753 HTTP/1.1
 Host: api.route360.net
@@ -33,3 +33,54 @@ layerManager          |              |
 ➝➝ y                | double       | y
 routing               |  |
 serializer            |  |
+
+### Response ###
+
+```
+jQuery21407051629743073136_1445327375342({
+    "code":"ok",
+    "data":{
+        "routes":
+        [{
+                "travelTime":1826,
+                "length":6822.425397322593,
+                "id":"",
+                "segments":[{
+                        "travelTime":316,
+                        "length":321.8185920694664,
+                        "endname":"target",
+                        "type":"WALK",
+                        "points":[
+                            [6895731,1480753,37],
+                            [...],
+                            [6895793,1481185,36]
+                        ]
+                    },{
+                        "departureTime":30300,
+                        "travelTime":180,
+                        "routeShortName":"U7",
+                        "arrivalTime":30480,
+                        "length":1629.0551578760137,
+                        "endname":"U Mierendorffplatz (Berlin)",
+                        "type":"TRANSIT",
+                        "startname":"U Bismarckstr. (Berlin)",
+                        "routeType":400,
+                        "tripHeadSign":"S+U Rathaus Spandau (Berlin)",
+                        "isTransit":true,
+                        "points":[
+                            [6895793,1481185,0],
+                            [...],
+                            [6893147,1481137,0]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "message":""
+})
+```
+
+key | type
+--- | ---
+a | b
