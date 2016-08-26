@@ -21,8 +21,8 @@ pathSerializer       | string     | —         | compact, geojson  | a string i
 — tm                 | JSONObject | —         |                   | all properties of the selected travel mode
 —— bike/walk         | JSONObject | —         |                   | an empty JSON object or with these properties:
 ——— speed            | int        | km/h      | positive number   | the average speed of this travel type
-——— uphillPenalty    | int        | meter     | positive number   | we add x meter to the length of a given linestring for each uphill elevation meter 
-——— downhillPenalty  | int        | meter     | positive number   | we subtract x meter from the length of a given linestring (min 1m) for each downhill elevation meter 
+——— uphill    | int        | meter     | positive number   | we add x meter to the length of a given linestring for each uphill elevation meter 
+——— downhill  | int        | meter     | positive number   | we subtract x meter from the length of a given linestring (min 1m) for each downhill elevation meter 
 —— car               | JSONObject | —         |                   | an empty json object, properties will be 
 —— transit           | JSONObject | —         |                   | include other modes for transport from to stations (walk/bike)
 ——— recommendations  | int        | —         | positive number   | number of recommendations that should be returned, only useful for routing not polygonization
