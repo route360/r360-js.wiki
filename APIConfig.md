@@ -11,7 +11,7 @@ elevation            | bool       | —         | true/false        | elevation 
 pathSerializer       | string     | —         | compact, geojson  | a string indicating which path (a connection via edges from nodes a to b in a network) serializer to use
 **polygon**          | JSONObject | —         | —                 | a polygon object with the following attributes 
 — minPolygonHoleSize | long       | sq. m     | positive numbers  | the area threshold of a hole inside a polygon which should not be filled with the corresponding polygon color, this is useful if you want to reduce the (file) size of the returned polygon but note that this decreases accuracy
-— serializer         | string     | —         | json, polygon     | in which format to serialize the polygons
+— serializer         | string     | —         | json, geojson     | in which format to serialize the polygons
 — pointReduction     | bool       | —         | true/false        | we perform a server side simplifaction of the polygons, this helps us to keep the transfer and render times short, if you don't need this then you can turn it off
 — values             | JSONArray  | seconds   | positive numbers  | this represents the different rings that should be displayed, for example: [300,600,900] means we want to have polygons for 5, 10 and 15 minutes
 **sources**          | JSONArray[JSONObject]  | — | —             | all the source points from which to start the routing/polygonization. each point has the following properties 
